@@ -1,0 +1,6 @@
+id=classic_adb_tcp
+name=Classic ADB TCP
+version=1.0
+versionCode=1
+author=kor3992
+description=Automatically enables classic ADB over TCP on port 5555.
