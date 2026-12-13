@@ -117,4 +117,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-**Made with ❤️ by Korbi**
+**Made with ❤️ by kor3992**
